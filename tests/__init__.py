@@ -1,0 +1,1 @@
+"""Paquete de pruebas unitarias para Taranis Black — Ruta 4 (Finanzas y Operaciones)."""

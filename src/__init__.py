@@ -1,0 +1,1 @@
+"""Paquete fuente de Taranis Black — Ruta 4 (Finanzas y Operaciones)."""
