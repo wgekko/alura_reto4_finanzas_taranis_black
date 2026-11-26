@@ -25,9 +25,9 @@ La aplicación se divide en **4 pestañas**[cite: 24]:
 Abre una terminal y ejecuta:
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
-cd reto_taramis_black_finanzas
-
+git clone 
+cd alura_reto4_finanzas_taranis_black
+```
 
 si desean cambiar los estilos de textos y background 
 deben crear una carpeta .streamlit y dentro de ella un archivo config.toml 
