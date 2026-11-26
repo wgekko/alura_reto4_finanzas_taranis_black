@@ -25,7 +25,7 @@ La aplicación se divide en **4 pestañas**[cite: 24]:
 Abre una terminal y ejecuta:
 
 ```bash
-git clone 
+git clone https://github.com/wgekko/alura_reto4_finanzas_taranis_black.git
 cd alura_reto4_finanzas_taranis_black
 ```
 
@@ -41,8 +41,6 @@ secondaryBackgroundColor = "#FFFFFF"
 textColor = "#1E293B"
 font = "sans serif"
 "
-
-
 
 Con el entorno activado, instala todo lo que necesita el proyecto:
 
@@ -60,5 +58,12 @@ Si quieres comprobar que todo el código funciona sin errores, ejecuta en la ter
 
 Bash
 pytest -v
+
+video demo 
+
+
+
+https://github.com/user-attachments/assets/7ecd02a7-be32-4e70-911e-61f98da22ea3
+
 
 
